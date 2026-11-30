@@ -16,7 +16,7 @@ Feel free to explore my projects and see what I'm building!
 [![GitHub](https://img.shields.io/badge/GitHub-ritaamaralsilva-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ritaamaralsilva)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ritaamaralsilva/)
 
-[**📄 Download my CV**](assets/Rita_Silva_CV.pdf) · [**Explore my work ↓**](#-selected-projects)
+<!-- [**📄 Download my CV**](assets/Rita_Silva_CV.pdf) · [**Explore my work ↓**](#-selected-projects) -->
 
 </div>
 
